@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Façades W3C Community Group</title>
+<meta name="description" content="The Data Façades W3C Community Group develops Façade-X, a vendor-neutral approach for accessing heterogeneous data sources with RDF technologies.">
+<style>
+  :root {
+    --ink: #1f2328;
+    --muted: #57606a;
+    --line: #d8dee4;
+    --bg: #ffffff;
+    --soft: #f6f8fa;
+    --accent: #005a9c; /* W3C blue */
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 17px; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--bg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  a { color: var(--accent); }
+  a:hover { text-decoration: none; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 1.25rem; }
+
+  header.site {
+    border-top: 6px solid var(--accent);
+    border-bottom: 1px solid var(--line);
+    padding: 2.5rem 0 2rem;
+  }
+  header.site .kicker {
+    text-transform: uppercase; letter-spacing: .08em;
+    font-size: .75rem; color: var(--muted); margin: 0 0 .4rem;
+  }
+  header.site h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .6rem; }
+  header.site p.lead { margin: 0; color: var(--muted); max-width: 44rem; }
+
+  nav.top { border-bottom: 1px solid var(--line); background: var(--soft); }
+  nav.top ul { list-style: none; margin: 0; padding: .6rem 0; display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; }
+  nav.top a { text-decoration: none; font-size: .9rem; }
+  nav.top a:hover { text-decoration: underline; }
+
+  main section { padding: 2rem 0 .5rem; }
+  main h2 { font-size: 1.35rem; margin: 0 0 .8rem; padding-bottom: .3rem; border-bottom: 1px solid var(--line); }
+  main h3 { font-size: 1.05rem; margin: 1.2rem 0 .3rem; }
+
+  ul.activities { padding-left: 1.2rem; }
+  ul.activities li { margin-bottom: .4rem; }
+
+  .specs { display: grid; gap: .8rem; margin: 0; padding: 0; list-style: none; }
+  .specs li { border: 1px solid var(--line); border-radius: 6px; padding: .8rem 1rem; }
+  .specs .title { font-weight: 600; }
+  .specs .title a { text-decoration: none; }
+  .specs .title a:hover { text-decoration: underline; }
+  .specs .desc { margin: .2rem 0 0; color: var(--muted); font-size: .92rem; }
+  .tag {
+    display: inline-block; font-size: .7rem; font-weight: 600; text-transform: uppercase;
+    letter-spacing: .05em; padding: .05rem .45rem; border-radius: 3px; margin-left: .4rem;
+    vertical-align: middle; border: 1px solid var(--line); color: var(--muted); background: var(--soft);
+  }
+  .versions { font-size: .9rem; margin: 1rem 0 0; }
+
+  .cta { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1rem 0; }
+  .cta a {
+    display: inline-block; padding: .5rem 1rem; border-radius: 6px;
+    border: 1px solid var(--accent); text-decoration: none; font-size: .95rem;
+  }
+  .cta a.primary { background: var(--accent); color: #fff; }
+  .cta a:hover { text-decoration: underline; }
+
+  dl.links { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.2rem; margin: 0; }
+  dl.links dt { font-weight: 600; }
+  dl.links dd { margin: 0; }
+  @media (max-width: 560px) {
+    dl.links { grid-template-columns: 1fr; }
+    dl.links dd { margin-bottom: .5rem; }
+  }
+
+  footer.site { margin-top: 2.5rem; border-top: 1px solid var(--line); background: var(--soft); padding: 1.5rem 0; font-size: .85rem; color: var(--muted); }
+  footer.site p { margin: .3rem 0; }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <p class="kicker">W3C Community Group</p>
+    <h1>Data Façades</h1>
+    <p class="lead">A vendor-neutral, interoperable approach for RDF technologies to access
+    heterogeneous data sources, based on the Façade-X metamodel.</p>
+  </div>
+</header>
+
+<nav class="top" aria-label="Sections">
+  <div class="wrap">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#specs">Specifications</a></li>
+      <li><a href="#join">Get involved</a></li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#people">People</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>About the group</h2>
+    <p>The Data Façades Community Group works towards the long-term stability and broader
+    adoption of the data façades approach. Façade-X was originally developed within the
+    <a href="https://sparql-anything.cc/">SPARQL Anything</a> project. The group aims to decouple
+    the method from that implementation and to specify it as a standard that other developers
+    and organisations, including graph database vendors, can implement.</p>
+
+    <h3>Activities</h3>
+    <ul class="activities">
+      <li><strong>The Façade-X method.</strong> Define the core principles and specifications that give
+      a homogeneous view over heterogeneous data sources.</li>
+      <li><strong>Format mappings (profiles).</strong> Specify mappings from data formats (e.g. CSV, JSON, XML)
+      to Façade-X, and a transparent process for adding new formats over time.</li>
+      <li><strong>SPARQL dialect.</strong> Standardise the conventions used for façade access, such as
+      <code>SERVICE</code> IRIs and magic properties.</li>
+      <li><strong>W3C collaboration.</strong> Liaise with the RDF &amp; SPARQL Working Group and other
+      groups, for consistency with the wider standards ecosystem.</li>
+      <li><strong>Implementations.</strong> Support implementations on other platforms, and extend the
+      approach to other languages such as SHACL.</li>
+    </ul>
+  </section>
+
+  <section id="specs">
+    <h2>Specifications</h2>
+    <p>The specifications are developed in the
+    <a href="https://github.com/w3c-facade-x/facade-x-specs">facade-x-specs</a> repository.
+    Readers new to Façade-X should start with the Primer.</p>
+
+    <ul class="specs">
+      <li>
+        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/">Façade-X Overview</a></div>
+        <p class="desc">Entry point to the specification documents.</p>
+      </li>
+      <li>
+        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/primer.html">Façade-X Primer</a><span class="tag">Non-normative</span></div>
+        <p class="desc">An example-driven introduction to Façade-X.</p>
+      </li>
+      <li>
+        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/schema.html">Façade-X Schema Vocabulary</a></div>
+        <p class="desc">The RDF vocabulary to access open-ended, heterogeneous resources (<code>fx:</code>, <code>http://sparql.xyz/facade-x/ns/</code>).</p>
+      </li>
+      <li>
+        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/engine.html">Façade-X Engine Vocabulary</a></div>
+        <p class="desc">Options for engines that build Façade-X representations of resources.</p>
+      </li>
+      <li>
+        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/sparql.html">Façade-X Data Access in SPARQL</a></div>
+        <p class="desc">Accessing heterogeneous resources as Façade-X through the SPARQL <code>SERVICE</code> clause.</p>
+      </li>
+      <li>
+        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/metamodel.html">Façade-X Concepts and Metamodel</a></div>
+        <p class="desc">The formal metamodel: containers, slots and values, with their axioms.</p>
+      </li>
+      <li>
+        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/mappings.html">Façade-X Mappings</a></div>
+        <p class="desc">Mappings from source formats to Façade-X.</p>
+      </li>
+    </ul>
+
+    <p class="versions">The links above point to the latest release.
+    The editor's draft is at <a href="https://w3c-facade-x.github.io/facade-x-specs/dev/">/dev/</a>;
+    release snapshots are kept under their version number, e.g.
+    <a href="https://w3c-facade-x.github.io/facade-x-specs/0.1/">0.1</a>.</p>
+  </section>
+
+  <section id="join">
+    <h2>Get involved</h2>
+    <p>Participation is open to everyone. W3C membership is not required: a free
+    <a href="https://www.w3.org/accounts/request">W3C account</a> is enough to join the group.
+    We welcome contributions from developers, organisations, and anyone working with data.</p>
+
+    <div class="cta">
+      <a class="primary" href="https://www.w3.org/community/facade-x/join">Join the group</a>
+      <a href="https://www.w3.org/community/facade-x/">Group page at W3C</a>
+      <a href="mailto:public-facade-x@w3.org">Write to the mailing list</a>
+    </div>
+
+    <dl class="links">
+      <dt>Mailing list</dt>
+      <dd><a href="mailto:public-facade-x@w3.org">public-facade-x@w3.org</a>
+        (<a href="https://lists.w3.org/Archives/Public/public-facade-x/">archives</a>)</dd>
+      <dt>Issues &amp; pull requests</dt>
+      <dd>Comment on the specifications through the
+        <a href="https://github.com/w3c-facade-x/facade-x-specs/issues">issue tracker</a> or open a
+        <a href="https://github.com/w3c-facade-x/facade-x-specs/pulls">pull request</a>.</dd>
+      <dt>Annotations</dt>
+      <dd>Join the Façade-X group on <a href="https://hypothes.is/groups/x5wgwMGK/facade-x">hypothes.is</a>
+        to annotate the specifications.</dd>
+      <dt>Meetings</dt>
+      <dd>Agendas and minutes are in the <a href="https://github.com/w3c-facade-x/meetings">meetings</a> repository;
+        recordings are on our <a href="https://www.youtube.com/channel/UCBgzQPRKpf-qcYU05sFN-Vg">YouTube channel</a>.</dd>
+    </dl>
+  </section>
+
+  <section id="resources">
+    <h2>Resources</h2>
+    <dl class="links">
+      <dt>GitHub organisation</dt>
+      <dd><a href="https://github.com/w3c-facade-x">github.com/w3c-facade-x</a></dd>
+      <dt>Specifications</dt>
+      <dd><a href="https://github.com/w3c-facade-x/facade-x-specs">facade-x-specs</a>: metamodel, vocabularies, SPARQL access, format mappings</dd>
+      <dt>Meetings</dt>
+      <dd><a href="https://github.com/w3c-facade-x/meetings">meetings</a>: notes, agendas and related material</dd>
+      <dt>Implementation</dt>
+      <dd><a href="https://sparql-anything.cc/">SPARQL Anything</a>, the reference implementation of Façade-X</dd>
+    </dl>
+  </section>
+
+  <section id="people">
+    <h2>People</h2>
+    <p>The group is chaired by <strong>Enrico Daga</strong> and <strong>Luigi Asprino</strong>.</p>
+    <p>We acknowledge the founding support of Julian Rojas, Ivo Velitchkov, Mathias Vanden Auweele,
+    Ryan Shaw, and Andy Seaborne.</p>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>This group is a <a href="https://www.w3.org/community/">W3C Community Group</a>. It is not a W3C
+    Working Group, and its specifications are not W3C Standards nor on the W3C Standards Track.
+    Contributions are made under the <a href="https://www.w3.org/community/about/agreements/cla/">W3C Community Contributor License Agreement</a>.</p>
+    <p><a href="https://github.com/w3c-facade-x/w3c-facade-x.github.io">Source of this page</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
