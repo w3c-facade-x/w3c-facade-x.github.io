@@ -52,18 +52,6 @@
   ul.activities { padding-left: 1.2rem; }
   ul.activities li { margin-bottom: .4rem; }
 
-  .specs { display: grid; gap: .8rem; margin: 0; padding: 0; list-style: none; }
-  .specs li { border: 1px solid var(--line); border-radius: 6px; padding: .8rem 1rem; }
-  .specs .title { font-weight: 600; }
-  .specs .title a { text-decoration: none; }
-  .specs .title a:hover { text-decoration: underline; }
-  .specs .desc { margin: .2rem 0 0; color: var(--muted); font-size: .92rem; }
-  .tag {
-    display: inline-block; font-size: .7rem; font-weight: 600; text-transform: uppercase;
-    letter-spacing: .05em; padding: .05rem .45rem; border-radius: 3px; margin-left: .4rem;
-    vertical-align: middle; border: 1px solid var(--line); color: var(--muted); background: var(--soft);
-  }
-  .versions { font-size: .9rem; margin: 1rem 0 0; }
 
   .cta { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1rem 0; }
   .cta a {
@@ -103,7 +91,6 @@
       <li><a href="#specs">Specifications</a></li>
       <li><a href="#join">Get involved</a></li>
       <li><a href="#resources">Resources</a></li>
-      <li><a href="#people">People</a></li>
     </ul>
   </div>
 </nav>
@@ -139,41 +126,17 @@
     <a href="https://github.com/w3c-facade-x/facade-x-specs">facade-x-specs</a> repository.
     Readers new to Façade-X should start with the Primer.</p>
 
-    <ul class="specs">
-      <li>
-        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/">Façade-X Overview</a></div>
-        <p class="desc">Entry point to the specification documents.</p>
-      </li>
-      <li>
-        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/primer.html">Façade-X Primer</a><span class="tag">Non-normative</span></div>
-        <p class="desc">An example-driven introduction to Façade-X.</p>
-      </li>
-      <li>
-        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/schema.html">Façade-X Schema Vocabulary</a></div>
-        <p class="desc">The RDF vocabulary to access open-ended, heterogeneous resources (<code>fx:</code>, <code>http://sparql.xyz/facade-x/ns/</code>).</p>
-      </li>
-      <li>
-        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/engine.html">Façade-X Engine Vocabulary</a></div>
-        <p class="desc">Options for engines that build Façade-X representations of resources.</p>
-      </li>
-      <li>
-        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/sparql.html">Façade-X Data Access in SPARQL</a></div>
-        <p class="desc">Accessing heterogeneous resources as Façade-X through the SPARQL <code>SERVICE</code> clause.</p>
-      </li>
-      <li>
-        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/metamodel.html">Façade-X Concepts and Metamodel</a></div>
-        <p class="desc">The formal metamodel: containers, slots and values, with their axioms.</p>
-      </li>
-      <li>
-        <div class="title"><a href="https://w3c-facade-x.github.io/facade-x-specs/mappings.html">Façade-X Mappings</a></div>
-        <p class="desc">Mappings from source formats to Façade-X.</p>
-      </li>
+    <ul>
+      <li><a href="https://w3c-facade-x.github.io/facade-x-specs/primer.html">Primer</a> (non-normative)</li>
+      <li><a href="https://w3c-facade-x.github.io/facade-x-specs/metamodel.html">Concepts and Metamodel</a></li>
+      <li><a href="https://w3c-facade-x.github.io/facade-x-specs/schema.html">Schema Vocabulary</a></li>
+      <li><a href="https://w3c-facade-x.github.io/facade-x-specs/engine.html">Engine Vocabulary</a></li>
+      <li><a href="https://w3c-facade-x.github.io/facade-x-specs/sparql.html">Data Access in SPARQL</a></li>
+      <li><a href="https://w3c-facade-x.github.io/facade-x-specs/mappings.html">Mappings</a></li>
     </ul>
-
-    <p class="versions">The links above point to the latest release.
-    The editor's draft is at <a href="https://w3c-facade-x.github.io/facade-x-specs/dev/">/dev/</a>;
-    release snapshots are kept under their version number, e.g.
-    <a href="https://w3c-facade-x.github.io/facade-x-specs/0.1/">0.1</a>.</p>
+    <p>See the <a href="https://w3c-facade-x.github.io/facade-x-specs/">specifications overview</a>
+    for the latest release, the <a href="https://w3c-facade-x.github.io/facade-x-specs/dev/">editor's draft</a>
+    and previous versions.</p>
   </section>
 
   <section id="join">
@@ -196,9 +159,6 @@
       <dd>Comment on the specifications through the
         <a href="https://github.com/w3c-facade-x/facade-x-specs/issues">issue tracker</a> or open a
         <a href="https://github.com/w3c-facade-x/facade-x-specs/pulls">pull request</a>.</dd>
-      <dt>Annotations</dt>
-      <dd>Join the Façade-X group on <a href="https://hypothes.is/groups/x5wgwMGK/facade-x">hypothes.is</a>
-        to annotate the specifications.</dd>
       <dt>Meetings</dt>
       <dd>Agendas and minutes are in the <a href="https://github.com/w3c-facade-x/meetings">meetings</a> repository;
         recordings are on our <a href="https://www.youtube.com/channel/UCBgzQPRKpf-qcYU05sFN-Vg">YouTube channel</a>.</dd>
@@ -219,12 +179,6 @@
     </dl>
   </section>
 
-  <section id="people">
-    <h2>People</h2>
-    <p>The group is chaired by <strong>Enrico Daga</strong> and <strong>Luigi Asprino</strong>.</p>
-    <p>We acknowledge the founding support of Julian Rojas, Ivo Velitchkov, Mathias Vanden Auweele,
-    Ryan Shaw, and Andy Seaborne.</p>
-  </section>
 
 </main>
 
